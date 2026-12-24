@@ -1,0 +1,1869 @@
+[
+{
+"n": 1,
+"name": "add_tax",
+"hint": "price * 1.18, then round(..., 2)",
+"cases": [
+[
+[
+100
+],
+118.0
+],
+[
+[
+0
+],
+0
+],
+[
+[
+999
+],
+1178.82
+]
+]
+},
+{
+"n": 2,
+"name": "greeting",
+"hint": "strip() and an f-text",
+"cases": [
+[
+[
+"Asha"
+],
+"Namaste, Asha!"
+],
+[
+[
+"  Ravi "
+],
+"Namaste, Ravi!"
+]
+]
+},
+{
+"n": 3,
+"name": "is_even",
+"hint": "number % 2 is the rest",
+"cases": [
+[
+[
+4
+],
+true
+],
+[
+[
+7
+],
+false
+],
+[
+[
+0
+],
+true
+]
+]
+},
+{
+"n": 4,
+"name": "bigger",
+"hint": "if a > b",
+"cases": [
+[
+[
+3,
+9
+],
+9
+],
+[
+[
+9,
+3
+],
+9
+],
+[
+[
+5,
+5
+],
+5
+]
+]
+},
+{
+"n": 5,
+"name": "to_number",
+"hint": "replace, then float",
+"cases": [
+[
+[
+"1,200"
+],
+1200.0
+],
+[
+[
+"15"
+],
+15.0
+],
+[
+[
+"1,00,000.5"
+],
+100000.5
+]
+]
+},
+{
+"n": 6,
+"name": "first_and_last",
+"hint": "items[0] and items[-1]",
+"cases": [
+[
+[
+[
+1,
+2,
+3
+]
+],
+[
+1,
+3
+]
+],
+[
+[
+[
+"a"
+]
+],
+[
+"a",
+"a"
+]
+]
+]
+},
+{
+"n": 7,
+"name": "add_all",
+"hint": "total = 0 before the loop",
+"cases": [
+[
+[
+[
+100,
+200,
+300
+]
+],
+600
+],
+[
+[
+[]
+],
+0
+],
+[
+[
+[
+-1,
+1
+]
+],
+0
+]
+]
+},
+{
+"n": 8,
+"name": "count_letter",
+"hint": "make both small first",
+"cases": [
+[
+[
+"Banana",
+"a"
+],
+3
+],
+[
+[
+"Asha",
+"A"
+],
+2
+],
+[
+[
+"",
+"x"
+],
+0
+]
+]
+},
+{
+"n": 9,
+"name": "bill_share",
+"hint": "ask before you divide",
+"cases": [
+[
+[
+1200,
+3
+],
+400
+],
+[
+[
+1200,
+0
+],
+null
+],
+[
+[
+100,
+8
+],
+12.5
+]
+]
+},
+{
+"n": 10,
+"name": "ending",
+"hint": "rsplit(\".\", 1) cuts at the last dot",
+"cases": [
+[
+[
+"a.csv"
+],
+"csv"
+],
+[
+[
+"B.CSV"
+],
+"csv"
+],
+[
+[
+"my.old.xlsx"
+],
+"xlsx"
+],
+[
+[
+"notes"
+],
+""
+]
+]
+},
+{
+"n": 11,
+"name": "initials",
+"hint": "split() gives the words",
+"cases": [
+[
+[
+"asha devi"
+],
+"AD"
+],
+[
+[
+"  ravi   kumar  rao "
+],
+"RKR"
+],
+[
+[
+""
+],
+""
+]
+]
+},
+{
+"n": 12,
+"name": "positive_only",
+"hint": "start with an empty list and append",
+"cases": [
+[
+[
+[
+1,
+-2,
+3,
+0
+]
+],
+[
+1,
+3
+]
+],
+[
+[
+[
+-1,
+-1
+]
+],
+[]
+]
+]
+},
+{
+"n": 13,
+"name": "no_doubles",
+"hint": "a set remembers what was seen",
+"cases": [
+[
+[
+[
+"Surat",
+"Pune",
+"Surat"
+]
+],
+[
+"Surat",
+"Pune"
+]
+],
+[
+[
+[]
+],
+[]
+],
+[
+[
+[
+3,
+1,
+3,
+2,
+1
+]
+],
+[
+3,
+1,
+2
+]
+]
+]
+},
+{
+"n": 14,
+"name": "get_city",
+"hint": "get has a second place for this",
+"cases": [
+[
+[
+{
+"name": "A",
+"city": "Surat"
+}
+],
+"Surat"
+],
+[
+[
+{
+"name": "B"
+}
+],
+"unknown"
+]
+]
+},
+{
+"n": 15,
+"name": "countdown",
+"hint": "range(start, 0, -1)",
+"cases": [
+[
+[
+3
+],
+[
+3,
+2,
+1
+]
+],
+[
+[
+1
+],
+[
+1
+]
+],
+[
+[
+0
+],
+[]
+]
+]
+},
+{
+"n": 16,
+"name": "average",
+"hint": "len() tells how many",
+"cases": [
+[
+[
+[
+2,
+4
+]
+],
+3
+],
+[
+[
+[
+5
+]
+],
+5
+],
+[
+[
+[]
+],
+null
+]
+]
+},
+{
+"n": 17,
+"name": "grade",
+"hint": "ask for the highest first",
+"cases": [
+[
+[
+75
+],
+"A"
+],
+[
+[
+74
+],
+"B"
+],
+[
+[
+50
+],
+"B"
+],
+[
+[
+35
+],
+"C"
+],
+[
+[
+34
+],
+"again"
+]
+]
+},
+{
+"n": 18,
+"name": "join_names",
+"hint": "\", \".join(...)",
+"cases": [
+[
+[
+[
+"Asha",
+"Ravi"
+]
+],
+"Asha, Ravi"
+],
+[
+[
+[]
+],
+""
+]
+]
+},
+{
+"n": 19,
+"name": "swap",
+"hint": "a, b = pair",
+"cases": [
+[
+[
+[
+1,
+2
+]
+],
+[
+2,
+1
+]
+],
+[
+[
+[
+"x",
+"y"
+]
+],
+[
+"y",
+"x"
+]
+]
+]
+},
+{
+"n": 20,
+"name": "longest",
+"hint": "remember the best so far",
+"cases": [
+[
+[
+[
+"a",
+"abc",
+"ab"
+]
+],
+"abc"
+],
+[
+[
+[
+"ab",
+"cd"
+]
+],
+"ab"
+],
+[
+[
+[]
+],
+""
+]
+]
+},
+{
+"n": 21,
+"name": "count_kinds",
+"hint": "start with all four at 0",
+"cases": [
+[
+[
+[
+"a.csv",
+"B.CSV",
+"c.xlsx",
+"d.json",
+"e.txt"
+]
+],
+{
+"csv": 2,
+"xlsx": 1,
+"json": 1,
+"other": 1
+}
+],
+[
+[
+[]
+],
+{
+"csv": 0,
+"xlsx": 0,
+"json": 0,
+"other": 0
+}
+],
+[
+[
+[
+"csv",
+"other.other"
+]
+],
+{
+"csv": 0,
+"xlsx": 0,
+"json": 0,
+"other": 2
+}
+]
+]
+},
+{
+"n": 22,
+"name": "total_by_city",
+"hint": "totals.get(city, 0) + amount",
+"cases": [
+[
+[
+[
+{
+"city": "Surat",
+"amount": 10
+},
+{
+"city": "Pune",
+"amount": 5
+},
+{
+"city": "Surat",
+"amount": 1
+}
+]
+],
+{
+"Surat": 11,
+"Pune": 5
+}
+],
+[
+[
+[]
+],
+{}
+]
+]
+},
+{
+"n": 23,
+"name": "split_good_bad",
+"hint": "try, and except ValueError",
+"cases": [
+[
+[
+[
+"10",
+"1,200",
+"n/a",
+""
+]
+],
+[
+[
+10.0,
+1200.0
+],
+[
+"n/a",
+""
+]
+]
+],
+[
+[
+[]
+],
+[
+[],
+[]
+]
+]
+]
+},
+{
+"n": 24,
+"name": "clean_name",
+"hint": "re.sub with \\b around the word",
+"cases": [
+[
+[
+" ABC Pvt. Ltd "
+],
+"abc pvt ltd"
+],
+[
+[
+"ABC Private Limited"
+],
+"abc pvt ltd"
+],
+[
+[
+"Unlimited Foods"
+],
+"unlimited foods"
+]
+]
+},
+{
+"n": 25,
+"name": "clean_hindi",
+"hint": "name the signs that go, do not use \\w",
+"cases": [
+[
+[
+"सूरत मिल्स."
+],
+"सूरत मिल्स"
+],
+[
+[
+"(दिल्ली), foods"
+],
+"दिल्ली foods"
+]
+]
+},
+{
+"n": 26,
+"name": "read_date",
+"hint": "datetime.strptime, then strftime",
+"cases": [
+[
+[
+"03/04/2026"
+],
+"2026-04-03"
+],
+[
+[
+"25/12/2026"
+],
+"2026-12-25"
+]
+]
+},
+{
+"n": 27,
+"name": "days_between",
+"hint": "date.fromisoformat, then minus, then .days",
+"cases": [
+[
+[
+"2026-04-03",
+"2026-04-10"
+],
+7
+],
+[
+[
+"2026-02-28",
+"2026-03-01"
+],
+1
+],
+[
+[
+"2028-02-28",
+"2028-03-01"
+],
+2
+]
+]
+},
+{
+"n": 28,
+"name": "unclear_date",
+"hint": "both numbers up to 12, and not equal",
+"cases": [
+[
+[
+"03/04/2026"
+],
+true
+],
+[
+[
+"25/04/2026"
+],
+false
+],
+[
+[
+"05/05/2026"
+],
+false
+]
+]
+},
+{
+"n": 29,
+"name": "find_pins",
+"hint": "\\b\\d{6}\\b",
+"cases": [
+[
+[
+"Surat 395003, bill 1234567, Pune 411001"
+],
+[
+"395003",
+"411001"
+]
+],
+[
+[
+"none"
+],
+[]
+]
+]
+},
+{
+"n": 30,
+"name": "missing_names",
+"hint": "one set minus the other",
+"cases": [
+[
+[
+[
+"a",
+"b",
+"c"
+],
+[
+"b"
+]
+],
+[
+"a",
+"c"
+]
+],
+[
+[
+[
+"a"
+],
+[
+"a"
+]
+],
+[]
+]
+]
+},
+{
+"n": 31,
+"name": "top_three",
+"hint": "sorted(..., key=..., reverse=True)[:3]",
+"cases": [
+[
+[
+[
+{
+"name": "a",
+"amount": 1
+},
+{
+"name": "b",
+"amount": 9
+},
+{
+"name": "c",
+"amount": 5
+},
+{
+"name": "d",
+"amount": 7
+}
+]
+],
+[
+"b",
+"d",
+"c"
+]
+],
+[
+[
+[]
+],
+[]
+]
+]
+},
+{
+"n": 32,
+"name": "csv_rows",
+"hint": "csv.DictReader(text.splitlines())",
+"cases": [
+[
+[
+"name,city\n\"Foods, Asha\",Surat"
+],
+[
+{
+"name": "Foods, Asha",
+"city": "Surat"
+}
+]
+],
+[
+[
+"name,city"
+],
+[]
+]
+]
+},
+{
+"n": 33,
+"name": "json_city",
+"hint": "json.loads, then get twice",
+"cases": [
+[
+[
+"{\"contact\": {\"city\": \"Surat\"}}"
+],
+"Surat"
+],
+[
+[
+"{\"name\": \"x\"}"
+],
+null
+],
+[
+[
+"{\"contact\": {}}"
+],
+null
+]
+]
+},
+{
+"n": 34,
+"name": "safe_name",
+"hint": "a loop over the signs, or re.sub",
+"cases": [
+[
+[
+"my report?.csv"
+],
+"my_report.csv"
+],
+[
+[
+"a/b:c.txt"
+],
+"abc.txt"
+]
+]
+},
+{
+"n": 35,
+"name": "one_shape",
+"hint": "str(...) first, then the comma",
+"cases": [
+[
+[
+{
+"name": " A ",
+"city": "Pune ",
+"amount": "1,200",
+"more": 1
+}
+],
+{
+"name": "A",
+"city": "Pune",
+"amount": 1200.0
+}
+],
+[
+[
+{
+"name": "B",
+"city": "Goa",
+"amount": 5
+}
+],
+{
+"name": "B",
+"city": "Goa",
+"amount": 5.0
+}
+]
+]
+},
+{
+"n": 36,
+"name": "month_totals",
+"hint": "the first seven signs are the month",
+"cases": [
+[
+[
+[
+[
+"2026-04-03",
+5
+],
+[
+"2026-04-30",
+5
+],
+[
+"2026-05-01",
+1
+]
+]
+],
+{
+"2026-04": 10,
+"2026-05": 1
+}
+],
+[
+[
+[]
+],
+{}
+]
+]
+},
+{
+"n": 37,
+"name": "chunks",
+"hint": "range(0, len(items), size)",
+"cases": [
+[
+[
+[
+1,
+2,
+3,
+4,
+5
+],
+2
+],
+[
+[
+1,
+2
+],
+[
+3,
+4
+],
+[
+5
+]
+]
+],
+[
+[
+[],
+3
+],
+[]
+]
+]
+},
+{
+"n": 38,
+"name": "group_first",
+"hint": "setdefault(letter, []).append(word)",
+"cases": [
+[
+[
+[
+"Asha",
+"amit",
+"Ravi"
+]
+],
+{
+"a": [
+"Asha",
+"amit"
+],
+"r": [
+"Ravi"
+]
+}
+],
+[
+[
+[]
+],
+{}
+]
+]
+},
+{
+"n": 39,
+"name": "paise",
+"hint": "Decimal(text) * 100",
+"cases": [
+[
+[
+[
+"0.10",
+"0.20"
+]
+],
+30
+],
+[
+[
+[
+"1.15",
+"2.20",
+"10"
+]
+],
+1335
+],
+[
+[
+[]
+],
+0
+]
+]
+},
+{
+"n": 40,
+"name": "report_line",
+"hint": "check first, then write",
+"cases": [
+[
+[
+200,
+195,
+5
+],
+"200 files: 195 good, 5 to look at"
+],
+[
+[
+200,
+188,
+0
+],
+"COUNT IS WRONG"
+]
+]
+},
+{
+"n": 41,
+"name": "newest_leads",
+"hint": "dictionary with the clean email as key; datetime.fromisoformat",
+"cases": [
+[
+[
+[
+{
+"email": " Asha@X.in ",
+"created_at": "2026-01-01T10:00:00+05:30"
+},
+{
+"email": "asha@x.in",
+"created_at": "2026-01-01T06:00:00+00:00"
+},
+{
+"email": null,
+"created_at": "2026-01-01T06:00:00+00:00"
+}
+]
+],
+[
+{
+"email": "asha@x.in",
+"created_at": "2026-01-01T06:00:00+00:00"
+}
+]
+],
+[
+[
+[]
+],
+[]
+]
+]
+},
+{
+"n": 42,
+"name": "broken_runs",
+"hint": "compare with list(range(len(steps)))",
+"cases": [
+[
+[
+[
+[
+"ok",
+0,
+1
+],
+[
+"ok",
+1,
+2
+],
+[
+"gap",
+0,
+1
+],
+[
+"gap",
+2,
+2
+],
+[
+"twice",
+0,
+1
+],
+[
+"twice",
+0,
+2
+]
+]
+],
+[
+"gap",
+"twice"
+]
+],
+[
+[
+[
+[
+"late",
+1,
+5
+],
+[
+"late",
+0,
+4
+]
+]
+],
+[]
+],
+[
+[
+[
+[
+"one",
+1,
+1
+]
+]
+],
+[
+"one"
+]
+]
+]
+},
+{
+"n": 43,
+"name": "bit_rate",
+"hint": "a negative difference: add 2**32",
+"cases": [
+[
+[
+1000,
+2000,
+10
+],
+800.0
+],
+[
+[
+4294966296,
+250,
+10
+],
+1000.0
+],
+[
+[
+1,
+2,
+0
+],
+null
+]
+]
+},
+{
+"n": 44,
+"name": "repair_add",
+"hint": "items + [new] makes a new list",
+"cases": [
+[
+[
+[
+1,
+2
+],
+3
+],
+[
+1,
+2,
+3
+]
+],
+[
+[
+[],
+1
+],
+[
+1
+]
+]
+]
+},
+{
+"n": 45,
+"name": "remove_all",
+"hint": "build a new list, do not remove while looping",
+"cases": [
+[
+[
+[
+1,
+2,
+2,
+3
+],
+2
+],
+[
+1,
+3
+]
+],
+[
+[
+[
+2,
+2
+],
+2
+],
+[]
+]
+]
+},
+{
+"n": 46,
+"name": "to_amount",
+"hint": "list the known empty words, then float",
+"cases": [
+[
+[
+null
+],
+null
+],
+[
+[
+" N/A "
+],
+null
+],
+[
+[
+"1,200"
+],
+1200.0
+],
+[
+[
+0
+],
+0.0
+],
+[
+[
+"12O0"
+],
+{
+"raises": "ValueError"
+}
+]
+]
+},
+{
+"n": 47,
+"name": "same_company",
+"hint": "a small helper function inside",
+"cases": [
+[
+[
+{
+"name": "A.B. Foods",
+"city": "Surat"
+},
+{
+"name": "ab  foods",
+"city": "surat"
+}
+],
+true
+],
+[
+[
+{
+"name": "AB Foods",
+"city": "Surat"
+},
+{
+"name": "AB Foods",
+"city": "Pune"
+}
+],
+false
+]
+]
+},
+{
+"n": 48,
+"name": "last_error",
+"hint": "go through the lines backwards",
+"cases": [
+[
+[
+"ok\nERROR a\nok\nERROR b\nok"
+],
+"ERROR b"
+],
+[
+[
+"ok"
+],
+null
+]
+]
+},
+{
+"n": 49,
+"name": "error_name",
+"hint": "strip, splitlines, [-1]",
+"cases": [
+[
+[
+"Traceback (most recent call last):\n  File \"a.py\", line 3\nValueError: bad\n\n"
+],
+"ValueError"
+],
+[
+[
+"KeyboardInterrupt"
+],
+"KeyboardInterrupt"
+]
+]
+},
+{
+"n": 50,
+"name": "rows_to_csv",
+"hint": "io.StringIO and csv.DictWriter(..., lineterminator=\"\\n\")",
+"cases": [
+[
+[
+[
+{
+"name": "Foods, Asha",
+"n": 1
+}
+]
+],
+"name,n\n\"Foods, Asha\",1\n"
+],
+[
+[
+[]
+],
+""
+]
+]
+},
+{
+"n": 51,
+"name": "garbled",
+"hint": "encode back, then decode rightly, inside try",
+"cases": [
+[
+[
+"à¤¸à¥‚à¤°à¤¤"
+],
+"सूरत"
+],
+[
+[
+"सूरत"
+],
+"सूरत"
+],
+[
+[
+"Surat"
+],
+"Surat"
+]
+]
+},
+{
+"n": 52,
+"name": "date_order",
+"hint": "a number above 12 can only be a day",
+"cases": [
+[
+[
+[
+"03/04/2026",
+"25/04/2026"
+]
+],
+"day first"
+],
+[
+[
+[
+"04/25/2026"
+]
+],
+"month first"
+],
+[
+[
+[
+"03/04/2026"
+]
+],
+"unclear"
+],
+[
+[
+[
+"25/04/2026",
+"04/25/2026"
+]
+],
+"mixed"
+]
+]
+},
+{
+"n": 53,
+"name": "where_lost",
+"hint": "remember the count of the station before",
+"cases": [
+[
+[
+[
+[
+"found",
+200
+],
+[
+"read",
+200
+],
+[
+"cleaned",
+188
+],
+[
+"written",
+188
+]
+]
+],
+"cleaned"
+],
+[
+[
+[
+[
+"found",
+3
+],
+[
+"read",
+3
+]
+]
+],
+null
+]
+]
+},
+{
+"n": 54,
+"name": "needs",
+"hint": "split(\"==\")",
+"cases": [
+[
+[
+"# mine\nopenpyxl==3.1.5\n\npandas\n"
+],
+{
+"openpyxl": "3.1.5"
+}
+],
+[
+[
+""
+],
+{}
+]
+]
+},
+{
+"n": 55,
+"name": "fill_down",
+"hint": "remember the last city that was not None",
+"cases": [
+[
+[
+[
+[
+"Surat",
+1
+],
+[
+null,
+2
+],
+[
+"Pune",
+3
+],
+[
+null,
+4
+]
+]
+],
+[
+[
+"Surat",
+1
+],
+[
+"Surat",
+2
+],
+[
+"Pune",
+3
+],
+[
+"Pune",
+4
+]
+]
+],
+[
+[
+[]
+],
+[]
+]
+]
+},
+{
+"n": 56,
+"name": "changed",
+"hint": "all keys: set(old) | set(new)",
+"cases": [
+[
+[
+{
+"a": 1,
+"b": 2,
+"c": null
+},
+{
+"a": 1,
+"b": 3,
+"d": 4
+}
+],
+[
+"b",
+"c",
+"d"
+]
+],
+[
+[
+{},
+{}
+],
+[]
+]
+]
+},
+{
+"n": 57,
+"name": "new_name",
+"hint": "a while loop that counts up",
+"cases": [
+[
+[
+"a.csv",
+[]
+],
+"a.csv"
+],
+[
+[
+"a.csv",
+[
+"a.csv"
+]
+],
+"a_2.csv"
+],
+[
+[
+"a.csv",
+[
+"a.csv",
+"a_2.csv"
+]
+],
+"a_3.csv"
+]
+]
+},
+{
+"n": 58,
+"name": "hide_phone",
+"hint": "re.sub and \\b",
+"cases": [
+[
+[
+"call 0000000000 now"
+],
+"call xxxxxxxxxx now"
+],
+[
+[
+"bill 12345"
+],
+"bill 12345"
+]
+]
+},
+{
+"n": 59,
+"name": "sum_report",
+"hint": "try around float only",
+"cases": [
+[
+[
+[
+[
+"a",
+"10"
+],
+[
+"b",
+""
+],
+[
+"c",
+"1,200"
+],
+[
+"d",
+"n/a"
+]
+]
+],
+{
+"good": 2,
+"bad": [
+"b",
+"d"
+],
+"total": 1210.0
+}
+],
+[
+[
+[]
+],
+{
+"good": 0,
+"bad": [],
+"total": 0.0
+}
+]
+]
+},
+{
+"n": 60,
+"name": "plan_moves",
+"hint": "first the plan, then the deed",
+"cases": [
+[
+[
+[
+"b.CSV",
+"a.json",
+"c"
+]
+],
+[
+[
+"a.json",
+"json"
+],
+[
+"b.CSV",
+"csv"
+],
+[
+"c",
+"look_at"
+]
+]
+],
+[
+[
+[]
+],
+[]
+]
+]
+}
+]

@@ -1,0 +1,5 @@
+{
+  "name": "Film 3: Python 1",
+  "image": "mcr.microsoft.com/devcontainers/python:3.14",
+  "postCreateCommand": "pip install -r requirements.txt"
+}
